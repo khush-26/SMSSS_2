@@ -439,8 +439,8 @@ function SideNav({
   return (
     <aside className="sidebar">
       <div className="brand">
-        <strong>St. Margaret</strong>
-        <span>Competition Portal</span>
+        <strong>Margaretian Talent Hub</strong>
+        <span>Inter-School Competition System</span>
       </div>
 
       <div className="nav-group">
@@ -569,8 +569,7 @@ function LoginScreen({
         <div className="login-hero">
           <h1>St. Margaret Competition Portal</h1>
           <p>
-            Seamless inter-school management from invite to awards. Sign in to
-            continue.
+            Inter-school competitions, talent tracking, approvals, and results in one beautiful dashboard.
           </p>
         </div>
 
@@ -582,7 +581,7 @@ function LoginScreen({
                 <input
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
-                  placeholder="your@school.edu"
+                  placeholder="name@stmargaretsrsecschool.com"
                 />
               </div>
               <div className="input-group">
@@ -954,7 +953,7 @@ function CompetitionBuilder({
                     onChange={(e) => handleFieldChange(competition.id, 'concept', e.target.value)}
                   />
                 </div>
-                <div className="grid-3">nbn   
+                <div className="grid-3">
                   <div className="input-group">
                     <label>Eligible classes</label>
                     <input
